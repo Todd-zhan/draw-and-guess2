@@ -1,0 +1,35 @@
+{
+  "name": "draw-and-guess-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "你画我猜远程联机版：Node.js + Socket.IO + 原生 Canvas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "tunnel": "node tunnel.js",
+    "test": "node tests/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "socket.io",
+    "canvas",
+    "drawing-game",
+    "multiplayer",
+    "you-draw-i-guess"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "localtunnel": "^2.0.2",
+    "socket.io-client": "^4.8.1"
+  },
+  "overrides": {
+    "ws": "^8.23.1",
+    "axios": "^1.22.0"
+  }
+}
